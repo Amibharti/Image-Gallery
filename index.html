@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="full-img" id="fullImgBox">
+       <img src="Images\image1.jpg" id="fullImg" >
+       <span onclick="closefullImg()">X</span>
+       
+
+
+    </div>
+    <div class="img-gallery">
+        <img src="Images\image1.jpg"  onclick="openfullImg(this.src)" >
+        <img src=" Images\image2.jpg"  onclick="openfullImg(this.src)">
+        <img src="Images\image3.jpg"  onclick="openfullImg(this.src)">
+        <img src="Images\image4.jpg"  onclick="openfullImg(this.src)">
+        <img src="Images\image5.jpg"  onclick="openfullImg(this.src)">
+       
+            
+    </div>
+    <script>
+        var fullImgBox=document.getElementById("fullImgBox");
+         var fullImg=document.getElementById("fullImg");
+
+
+        function openfullImg(pic){
+            fullImgBox.style.display="flex";
+            fullImg.src=pic;
+        }
+
+        function closefullImg(){
+            fullImgBox.style.display="none";
+
+        }
+
+
+
+    </script>
+    
+</body>
+</html>
